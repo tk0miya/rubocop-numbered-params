@@ -19,6 +19,7 @@ jobs:
         ruby:
           - '3.3'
           - '3.4'
+          - '4.0'
           - 'ruby'
 
     steps:
@@ -26,7 +27,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Set up Ruby
-        uses: ruby/setup-ruby@v1.349.0
+        uses: ruby/setup-ruby@v1.350.0
         with:
           ruby-version: ${{ matrix.ruby }}
           bundler-cache: true
